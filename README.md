@@ -13,7 +13,7 @@ Built on the 94 skills from [arjun988/blender-skills](https://github.com/arjun98
 ## Install
 
 ```powershell
-git clone <this repo> blender-skills-hub
+git clone https://github.com/ThiinkMG/blender-skills-hub
 cd blender-skills-hub
 .\install.ps1            # add -AlsoGlobal to make every Blender skill available in all projects
 ```
