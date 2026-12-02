@@ -1,0 +1,1434 @@
+[
+  {
+    "name": "blender-director",
+    "group": "Direction & Pipeline",
+    "discipline": "Production direction",
+    "phase": "Start / end of every job",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "QA & Pipeline"
+    ],
+    "summary": "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art.",
+    "best_use": "Always start here for any multi-step job: writes the production brief and picks the skills.",
+    "triggers": "Blender, 3D asset, game-ready, pipeline, workflow, plan, coordinate, technical artist",
+    "related": "blender-modeler, hard-surface, prop-artist, vehicle-artist, environment-artist, character-artist, asset-optimization, export-pipeline, qa-review"
+  },
+  {
+    "name": "qa-review",
+    "group": "Direction & Pipeline",
+    "discipline": "Production direction",
+    "phase": "Start / end of every job",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "QA & Pipeline"
+    ],
+    "summary": "Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP.",
+    "best_use": "Last gate before export or delivery: screenshots, checklist, ship/no-ship.",
+    "triggers": "QA, quality assurance, review, validation, checklist, screenshot review, ship check, art review",
+    "related": "asset-optimization, export-pipeline, blender-director, lookdev"
+  },
+  {
+    "name": "scene-assembly",
+    "group": "Direction & Pipeline",
+    "discipline": "Production direction",
+    "phase": "Start / end of every job",
+    "areas": [
+      "Level & World Design",
+      "Pre-production",
+      "QA & Pipeline"
+    ],
+    "summary": "Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly via MCP.",
+    "best_use": "Organize big scenes: collections, linked libraries, overrides, streaming-friendly sets.",
+    "triggers": "scene assembly, layout, linking, library override, collection instance, level layout, set assembly, outliner organization",
+    "related": "environment-artist, set-dressing, blender-modeler, lighting, qa-review"
+  },
+  {
+    "name": "archviz",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Lighting & Rendering",
+      "Film & Cinematics"
+    ],
+    "summary": "Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP.",
+    "best_use": "Build the geometry for the asset type named in the skill.",
+    "triggers": "archviz, architectural visualization, interior render, exterior render, real estate render, architecture viz",
+    "related": "environment-artist, materials, lighting, camera-cinematography, rendering, compositing, lookdev"
+  },
+  {
+    "name": "blender-modeler",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization.",
+    "best_use": "Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP.",
+    "triggers": "model, blockout, edit mode, modifier, collection, mesh, primitive, snap, pivot, scene organization",
+    "related": "hard-surface, environment-artist, asset-optimization, uv-workflow"
+  },
+  {
+    "name": "character-artist",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes.",
+    "best_use": "Use for game characters, facial expressions, and production character assets in Blender via MCP.",
+    "triggers": "character, human, anatomy, face, facial, clothing, hair, body, edge loop, expression, portrait",
+    "related": "sculpting, retopology, rigging, uv-workflow, materials"
+  },
+  {
+    "name": "creature-artist",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement.",
+    "best_use": "Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP.",
+    "triggers": "creature, monster, alien, fantasy, dragon, beast, organic design, muscle, anatomy, fauna",
+    "related": "sculpting, retopology, rigging, character-artist"
+  },
+  {
+    "name": "environment-artist",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition.",
+    "best_use": "Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP.",
+    "triggers": "environment, modular kit, building, terrain, vegetation, architecture, interior, exterior, level art, scene composition",
+    "related": "geometry-nodes, procedural-modeling, materials, lighting"
+  },
+  {
+    "name": "hard-surface",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props.",
+    "best_use": "Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accurate surfaces in Blender via MCP.",
+    "triggers": "hard surface, sci-fi, industrial, military, vehicle, spaceship, weapon, robot, machinery, boolean, bevel, panel line, greeble, mechanical",
+    "related": "blender-modeler, materials, uv-workflow, asset-optimization, vehicle-artist, prop-artist"
+  },
+  {
+    "name": "prop-artist",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props.",
+    "best_use": "Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop.",
+    "triggers": "prop, props, furniture, chair, table, bottle, tool, kitbash, household, everyday object, hero prop, set prop",
+    "related": "blender-modeler, hard-surface, materials, uv-workflow, asset-optimization, set-dressing"
+  },
+  {
+    "name": "vegetation-artist",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP.",
+    "best_use": "Build the geometry for the asset type named in the skill.",
+    "triggers": "vegetation, foliage, tree, plant, grass, bush, leaf cards, canopy, ivy, forest",
+    "related": "environment-artist, geometry-nodes, materials, lod-pipeline, procedural-modeling"
+  },
+  {
+    "name": "vehicle-artist",
+    "group": "Modeling",
+    "discipline": "3D modeling",
+    "phase": "Blockout -> detail",
+    "areas": [
+      "3D Modeling",
+      "Pre-production",
+      "Game Dev"
+    ],
+    "summary": "Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP.",
+    "best_use": "Build the geometry for the asset type named in the skill.",
+    "triggers": "vehicle, car, truck, aircraft, plane, ship, boat, mech, tank, motorcycle, transit, chassis, bodywork",
+    "related": "hard-surface, blender-modeler, materials, lod-pipeline, collision-proxy, export-pipeline"
+  },
+  {
+    "name": "geometry-nodes",
+    "group": "Sculpt, Topology & Procedural",
+    "discipline": "3D modeling (advanced)",
+    "phase": "Detail -> clean topology",
+    "areas": [
+      "3D Modeling",
+      "Game Dev"
+    ],
+    "summary": "Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups.",
+    "best_use": "Use for procedural asset generation and instancing pipelines via MCP.",
+    "triggers": "geometry nodes, procedural, scatter, node group, GN_, instancing, parametric",
+    "related": "procedural-modeling, environment-artist, blender-modeler"
+  },
+  {
+    "name": "procedural-modeling",
+    "group": "Sculpt, Topology & Procedural",
+    "discipline": "3D modeling (advanced)",
+    "phase": "Detail -> clean topology",
+    "areas": [
+      "3D Modeling",
+      "Game Dev"
+    ],
+    "summary": "Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP.",
+    "best_use": "High-detail sculpting, animation-ready retopo, or node-driven procedural assets.",
+    "triggers": "procedural modeling, procedural rock, procedural building, terrain, road, pipe, cable, sci-fi panel, parametric",
+    "related": "geometry-nodes, environment-artist, blender-modeler"
+  },
+  {
+    "name": "retopology",
+    "group": "Sculpt, Topology & Procedural",
+    "discipline": "3D modeling (advanced)",
+    "phase": "Detail -> clean topology",
+    "areas": [
+      "3D Modeling",
+      "Game Dev"
+    ],
+    "summary": "Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow.",
+    "best_use": "Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP.",
+    "triggers": "retopo, retopology, edge loop, quad, topology, animation ready, poly reduction, remesh",
+    "related": "character-artist, creature-artist, sculpting, uv-workflow"
+  },
+  {
+    "name": "sculpting",
+    "group": "Sculpt, Topology & Procedural",
+    "discipline": "3D modeling (advanced)",
+    "phase": "Detail -> clean topology",
+    "areas": [
+      "3D Modeling",
+      "Game Dev"
+    ],
+    "summary": "Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage.",
+    "best_use": "Use when high-frequency surface detail is needed before retopology in Blender via MCP.",
+    "triggers": "sculpt, dyntopo, multires, brush, wrinkle, damage, organic detail, surface detail, alpha",
+    "related": "retopology, character-artist, creature-artist, blender-modeler"
+  },
+  {
+    "name": "hair-groom",
+    "group": "Surfacing",
+    "discipline": "Texturing & shading",
+    "phase": "After topology is locked",
+    "areas": [
+      "Texturing & Shading",
+      "Game Dev"
+    ],
+    "summary": "Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows.",
+    "best_use": "Use for characters, creatures, and real-time hair cards via MCP.",
+    "triggers": "hair, groom, fur, hair cards, particle hair, curves hair, scalp, bangs, beard, whiskers",
+    "related": "character-artist, creature-artist, materials, texture-workflow, rendering"
+  },
+  {
+    "name": "lookdev",
+    "group": "Surfacing",
+    "discipline": "Texturing & shading",
+    "phase": "After topology is locked",
+    "areas": [
+      "Texturing & Shading",
+      "Game Dev"
+    ],
+    "summary": "Look development loop for Blender assets combining materials, lighting, camera, and screenshot comparison until shading reads correctly via MCP.",
+    "best_use": "Unwrap, texture, bake and shade assets; iterate the look until it reads.",
+    "triggers": "lookdev, look development, shading review, material lighting loop, turntable, asset presentation",
+    "related": "materials, lighting, rendering, camera-cinematography, compositing, qa-review"
+  },
+  {
+    "name": "materials",
+    "group": "Surfacing",
+    "discipline": "Texturing & shading",
+    "phase": "After topology is locked",
+    "areas": [
+      "Texturing & Shading",
+      "Game Dev"
+    ],
+    "summary": "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders.",
+    "best_use": "Use for look development, material reuse, and production shading in Blender via MCP.",
+    "triggers": "material, shader, PBR, procedural, metal, wood, fabric, glass, rust, moss, Principled BSDF",
+    "related": "texture-workflow, uv-workflow, lighting, rendering"
+  },
+  {
+    "name": "texture-workflow",
+    "group": "Surfacing",
+    "discipline": "Texturing & shading",
+    "phase": "After topology is locked",
+    "areas": [
+      "Texturing & Shading",
+      "Game Dev"
+    ],
+    "summary": "Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization.",
+    "best_use": "Use for game-ready texture pipelines in Blender via MCP.",
+    "triggers": "texture, bake, normal map, AO, curvature, roughness, metallic, height, atlas, decal, emission",
+    "related": "uv-workflow, materials, asset-optimization"
+  },
+  {
+    "name": "uv-workflow",
+    "group": "Surfacing",
+    "discipline": "Texturing & shading",
+    "phase": "After topology is locked",
+    "areas": [
+      "Texturing & Shading",
+      "Game Dev"
+    ],
+    "summary": "Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts.",
+    "best_use": "Use when preparing meshes for texturing and engine export in Blender via MCP.",
+    "triggers": "UV, unwrap, seam, texel density, UV pack, UDIM, lightmap UV, UV layout",
+    "related": "texture-workflow, materials, export-pipeline"
+  },
+  {
+    "name": "animation",
+    "group": "Rigging & Animation",
+    "discipline": "Rigging & animation",
+    "phase": "After final topology",
+    "areas": [
+      "Rigging & Animation",
+      "Film & Cinematics",
+      "Game Dev"
+    ],
+    "summary": "Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP.",
+    "best_use": "Rig deforming or mechanical assets and animate cycles, combat or shots.",
+    "triggers": "animation, animate, walk cycle, run cycle, idle, combat, NLA, graph editor, keyframe",
+    "related": "rigging, blender-modeler, export-pipeline"
+  },
+  {
+    "name": "rigging",
+    "group": "Rigging & Animation",
+    "discipline": "Rigging & animation",
+    "phase": "After final topology",
+    "areas": [
+      "Rigging & Animation",
+      "Film & Cinematics",
+      "Game Dev"
+    ],
+    "summary": "Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers.",
+    "best_use": "Use before animation on deforming assets via MCP.",
+    "triggers": "rig, rigging, armature, bone, IK, FK, weight paint, constraint, facial rig, driver",
+    "related": "animation, character-artist, blender-modeler"
+  },
+  {
+    "name": "cloth-sim",
+    "group": "Simulation & VFX",
+    "discipline": "Simulation & effects",
+    "phase": "Shot / gameplay FX pass",
+    "areas": [
+      "Simulation",
+      "VFX",
+      "Film & Cinematics"
+    ],
+    "summary": "Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP.",
+    "best_use": "Cloth, rigid/soft body, destruction and particle/smoke/fire effects.",
+    "triggers": "cloth, garment, clothing sim, fabric sim, pin group, shape key bake, cloth bake, dress, cape, soft clothing",
+    "related": "character-artist, physics-sim, materials, animation, export-pipeline"
+  },
+  {
+    "name": "physics-sim",
+    "group": "Simulation & VFX",
+    "discipline": "Simulation & effects",
+    "phase": "Shot / gameplay FX pass",
+    "areas": [
+      "Simulation",
+      "VFX",
+      "Film & Cinematics"
+    ],
+    "summary": "Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP.",
+    "best_use": "Cloth, rigid/soft body, destruction and particle/smoke/fire effects.",
+    "triggers": "physics, rigid body, soft body, destruction, fracture, debris, constraint, simulation bake, collapse",
+    "related": "vfx-fx, cloth-sim, animation, export-pipeline, collision-proxy"
+  },
+  {
+    "name": "vfx-fx",
+    "group": "Simulation & VFX",
+    "discipline": "Simulation & effects",
+    "phase": "Shot / gameplay FX pass",
+    "areas": [
+      "Simulation",
+      "VFX",
+      "Film & Cinematics"
+    ],
+    "summary": "Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP.",
+    "best_use": "Cloth, rigid/soft body, destruction and particle/smoke/fire effects.",
+    "triggers": "VFX, FX, smoke, fire, explosion, particles, sparks, trails, muzzle flash, magic effect, geometry nodes FX",
+    "related": "geometry-nodes, physics-sim, materials, lighting, rendering, compositing"
+  },
+  {
+    "name": "camera-cinematography",
+    "group": "Lighting, Camera & Render",
+    "discipline": "Lighting & cinematography",
+    "phase": "Look dev -> final frames",
+    "areas": [
+      "Film & Cinematics",
+      "Pre-production",
+      "Lighting & Rendering"
+    ],
+    "summary": "Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP.",
+    "best_use": "Light scenes, frame shots, render stills/animation and composite the result.",
+    "triggers": "camera, cinematography, lens, framing, composition, shot, dolly, orbit, focal length, depth of field, camera animation",
+    "related": "rendering, lighting, animation, compositing, lookdev"
+  },
+  {
+    "name": "compositing",
+    "group": "Lighting, Camera & Render",
+    "discipline": "Lighting & cinematography",
+    "phase": "Look dev -> final frames",
+    "areas": [
+      "Post-production",
+      "VFX",
+      "Film & Cinematics"
+    ],
+    "summary": "Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP.",
+    "best_use": "Light scenes, frame shots, render stills/animation and composite the result.",
+    "triggers": "compositor, compositing, grade, beauty pass, render passes, cryptomatte, glare, vignette, color correction, post",
+    "related": "rendering, lighting, lookdev, camera-cinematography, vfx-fx"
+  },
+  {
+    "name": "lighting",
+    "group": "Lighting, Camera & Render",
+    "discipline": "Lighting & cinematography",
+    "phase": "Look dev -> final frames",
+    "areas": [
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Post-production"
+    ],
+    "summary": "Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination.",
+    "best_use": "Use for look development and scene atmosphere via MCP.",
+    "triggers": "lighting, light, HDRI, three point, rim light, volumetric, fog, mood, cinematic, horror lighting",
+    "related": "rendering, materials, realistic-style, horror-style"
+  },
+  {
+    "name": "rendering",
+    "group": "Lighting, Camera & Render",
+    "discipline": "Lighting & cinematography",
+    "phase": "Look dev -> final frames",
+    "areas": [
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Post-production"
+    ],
+    "summary": "Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization.",
+    "best_use": "Use for final output and look validation via MCP.",
+    "triggers": "render, Cycles, Eevee, sampling, denoise, camera, render pass, color management, output",
+    "related": "lighting, materials, realistic-style, stylized-style"
+  },
+  {
+    "name": "set-dressing",
+    "group": "Layout & Set Dressing",
+    "discipline": "Level & environment layout",
+    "phase": "Scene assembly",
+    "areas": [
+      "Level & World Design",
+      "Film & Cinematics",
+      "Game Dev"
+    ],
+    "summary": "Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP.",
+    "best_use": "Dress spaces with props that tell a story and stay readable.",
+    "triggers": "set dressing, dressing, storytelling props, interior dressing, clutter, narrative placement, set decals",
+    "related": "prop-artist, scene-assembly, environment-artist, horror-style, qa-review"
+  },
+  {
+    "name": "asset-optimization",
+    "group": "Optimization & Game Export",
+    "discipline": "Game-ready delivery",
+    "phase": "Before export",
+    "areas": [
+      "Game Dev",
+      "Engine & Code Integration",
+      "QA & Pipeline"
+    ],
+    "summary": "Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance.",
+    "best_use": "Use before export on all production assets via MCP.",
+    "triggers": "optimize, optimization, polycount, LOD, cleanup, performance, game ready, validate, triangle count",
+    "related": "export-pipeline, blender-modeler, uv-workflow"
+  },
+  {
+    "name": "collision-proxy",
+    "group": "Optimization & Game Export",
+    "discipline": "Game-ready delivery",
+    "phase": "Before export",
+    "areas": [
+      "Game Dev",
+      "Engine & Code Integration",
+      "QA & Pipeline"
+    ],
+    "summary": "Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP.",
+    "best_use": "Hit budgets, build LODs and collision, then export cleanly to the target engine.",
+    "triggers": "collision, collider, UCX, UHX, convex hull, physics proxy, hitbox, blocking volume",
+    "related": "lod-pipeline, unity-export, unreal-export, asset-optimization, physics-sim"
+  },
+  {
+    "name": "export-pipeline",
+    "group": "Optimization & Game Export",
+    "discipline": "Game-ready delivery",
+    "phase": "Before export",
+    "areas": [
+      "Game Dev",
+      "Engine & Code Integration",
+      "QA & Pipeline"
+    ],
+    "summary": "Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP.",
+    "best_use": "Hit budgets, build LODs and collision, then export cleanly to the target engine.",
+    "triggers": "export, FBX, GLTF, GLB, OBJ, USD, Alembic, Unity, Unreal, game engine import",
+    "related": "asset-optimization, blender-modeler, materials"
+  },
+  {
+    "name": "godot-export",
+    "group": "Optimization & Game Export",
+    "discipline": "Game-ready delivery",
+    "phase": "Before export",
+    "areas": [
+      "Game Dev",
+      "Engine & Code Integration",
+      "QA & Pipeline"
+    ],
+    "summary": "Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP.",
+    "best_use": "Hit budgets, build LODs and collision, then export cleanly to the target engine.",
+    "triggers": "Godot, Godot export, Godot GLTF, Godot GLB, Godot materials, Godot animation",
+    "related": "export-pipeline, lod-pipeline, collision-proxy, asset-optimization, materials"
+  },
+  {
+    "name": "lod-pipeline",
+    "group": "Optimization & Game Export",
+    "discipline": "Game-ready delivery",
+    "phase": "Before export",
+    "areas": [
+      "Game Dev",
+      "Engine & Code Integration",
+      "QA & Pipeline"
+    ],
+    "summary": "Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP.",
+    "best_use": "Hit budgets, build LODs and collision, then export cleanly to the target engine.",
+    "triggers": "LOD, LODs, level of detail, decimate, LOD0, LOD1, impostor, screen size",
+    "related": "asset-optimization, export-pipeline, unity-export, unreal-export, collision-proxy"
+  },
+  {
+    "name": "unity-export",
+    "group": "Optimization & Game Export",
+    "discipline": "Game-ready delivery",
+    "phase": "Before export",
+    "areas": [
+      "Game Dev",
+      "Engine & Code Integration",
+      "QA & Pipeline"
+    ],
+    "summary": "Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP.",
+    "best_use": "Hit budgets, build LODs and collision, then export cleanly to the target engine.",
+    "triggers": "Unity, Unity export, Unity FBX, Unity GLTF, humanoid, Unity materials, Unity LOD, Unity collision",
+    "related": "export-pipeline, lod-pipeline, collision-proxy, asset-optimization, materials"
+  },
+  {
+    "name": "unreal-export",
+    "group": "Optimization & Game Export",
+    "discipline": "Game-ready delivery",
+    "phase": "Before export",
+    "areas": [
+      "Game Dev",
+      "Engine & Code Integration",
+      "QA & Pipeline"
+    ],
+    "summary": "Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP.",
+    "best_use": "Hit budgets, build LODs and collision, then export cleanly to the target engine.",
+    "triggers": "Unreal, UE5, UE4, Unreal export, UCX, Unreal LOD, skeletal mesh, Unreal FBX, socket",
+    "related": "export-pipeline, lod-pipeline, collision-proxy, asset-optimization, materials"
+  },
+  {
+    "name": "anime-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "anime, cel shade, toon shader, anime style, hard shadows, manga, Japanese animation look",
+    "related": "stylized-style, materials, rendering, character-artist, compositing"
+  },
+  {
+    "name": "cartoon-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "cartoon, toon, rubber hose, Saturday morning, bold cartoon, graphic cartoon",
+    "related": "stylized-style, anime-style, materials, rendering, character-artist"
+  },
+  {
+    "name": "chibi-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "chibi, SD, super deformed, cute proportions, chibi character",
+    "related": "anime-style, cartoon-style, character-artist, stylized-style"
+  },
+  {
+    "name": "comic-book-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "comic book, comics, graphic novel, ink lines, halftone, Ben Day, superhero comic",
+    "related": "stylized-style, materials, rendering, compositing, camera-cinematography"
+  },
+  {
+    "name": "frutiger-aero-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "Frutiger Aero, aero, aqua UI, glossy 2000s, vista aesthetic, bubbly futurism",
+    "related": "neon-retrofuturism, materials, lighting, environment-artist, lookdev"
+  },
+  {
+    "name": "hand-painted-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "hand painted, hand-painted, painted texture, brushwork, stylized painted",
+    "related": "stylized-style, texture-workflow, materials, lookdev"
+  },
+  {
+    "name": "hd-2d-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "HD-2D, HD2D, Octopath, triangle strategy, pixel 3D hybrid",
+    "related": "pixel-art-style, environment-artist, camera-cinematography, lighting, compositing"
+  },
+  {
+    "name": "isometric-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "isometric, iso camera, diorama, strategy game, tile asset, orthographic iso, city builder view",
+    "related": "camera-cinematography, environment-artist, lowpoly-style, scene-assembly, rendering"
+  },
+  {
+    "name": "lowpoly-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom.",
+    "best_use": "Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere.",
+    "triggers": "lowpoly, low poly, PS1, PS2, retro, Lethal Company, Mouthwashing, minimal polygon, flat shading",
+    "related": "environment-artist, materials, export-pipeline, horror-style"
+  },
+  {
+    "name": "manga-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "manga, seinen, shonen, shojo, screentone, manga panel, Japanese comic",
+    "related": "anime-style, comic-book-style, compositing, camera-cinematography"
+  },
+  {
+    "name": "minimalist-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "minimalist, minimal, abstract, reduced forms, negative space, simple shapes",
+    "related": "stylized-style, materials, camera-cinematography, lookdev"
+  },
+  {
+    "name": "neon-retrofuturism",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "neon, vaporwave, synthwave, retrofuturistic, outrun, retrowave, neon nights",
+    "related": "sci-fi-punk-worlds, lighting, materials, compositing, environment-artist"
+  },
+  {
+    "name": "noir-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "noir, neo-noir, hardboiled, detective noir, high contrast black and white",
+    "related": "camera-cinematography, lighting, compositing, materials, lookdev"
+  },
+  {
+    "name": "painterly-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "painterly, watercolor, oil painting, impressionist, illustrative paint, gouache",
+    "related": "hand-painted-style, stylized-style, materials, compositing, rendering"
+  },
+  {
+    "name": "pixel-art-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "pixel art, pixel, texel, low res texture, sprite-like, pixelated",
+    "related": "lowpoly-style, retro-8bit-style, retro-16bit-style, hd-2d-style, materials"
+  },
+  {
+    "name": "realistic-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization.",
+    "best_use": "Use for cinematic and AAA game realism.",
+    "triggers": "realistic, photoreal, AAA, photogrammetry, scan cleanup, PBR accurate, high poly, cinematic",
+    "related": "texture-workflow, rendering, materials, uv-workflow"
+  },
+  {
+    "name": "retro-16bit-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "16-bit, 16bit, SNES, Genesis, Mega Drive, retro 16-bit",
+    "related": "pixel-art-style, retro-8bit-style, materials, lookdev"
+  },
+  {
+    "name": "retro-8bit-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "8-bit, 8bit, NES, retro 8-bit, four color, chunky pixel",
+    "related": "pixel-art-style, retro-16bit-style, lowpoly-style, materials"
+  },
+  {
+    "name": "stop-motion-craft-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "stop motion, claymation, clay, paper craft, papercraft, handmade, craft aesthetic, puppet physical",
+    "related": "materials, lighting, camera-cinematography, character-artist, mascot-puppet-horror"
+  },
+  {
+    "name": "stylized-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows.",
+    "best_use": "Use for non-photorealistic game and animation projects.",
+    "triggers": "stylized, NPR, hand-painted, toon, cartoon, exaggerated, shape language, cel shading",
+    "related": "materials, rendering, lowpoly-style, environment-artist"
+  },
+  {
+    "name": "vector-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "vector, flat design, clean vector, graphic flat, svg-like",
+    "related": "minimalist-style, cartoon-style, materials, rendering"
+  },
+  {
+    "name": "visual-console-eras",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Post-production"
+    ],
+    "summary": "Visual era art direction for Blender covering PS1\u2013PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "PS1 style, PS2 style, PS3 style, PS4 style, PS5 style, retro arcade, DOS style, CRT style, VHS style, film grain",
+    "related": "lowpoly-style, psx-horror-style, realistic-style, compositing, materials"
+  },
+  {
+    "name": "voxel-style",
+    "group": "Art Styles",
+    "discipline": "Art direction (style)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "2D / Stylized",
+      "Texturing & Shading",
+      "Lighting & Rendering"
+    ],
+    "summary": "Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets.",
+    "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+    "triggers": "voxel, Minecraft, blocky, cube world, pixel voxel, grid block, chunk",
+    "related": "lowpoly-style, environment-artist, materials, geometry-nodes"
+  },
+  {
+    "name": "analog-found-footage-horror",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Film & Cinematics",
+      "Post-production"
+    ],
+    "summary": "Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "analog horror, found footage, VHS horror, CRT horror, tape horror, Mandel effect, lost media",
+    "related": "horror-style, psx-horror-style, camera-cinematography, compositing, lighting"
+  },
+  {
+    "name": "body-horror-style",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "body horror, mutation, flesh, visceral, grotesque anatomy, Cronenberg",
+    "related": "horror-style, creature-artist, sculpting, materials, character-artist"
+  },
+  {
+    "name": "cosmic-eldritch-horror",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "cosmic horror, eldritch, Lovecraftian, Lovecraft, non-Euclidean, unknowable, void horror",
+    "related": "horror-style, creature-artist, lighting, vfx-fx, compositing"
+  },
+  {
+    "name": "dream-weirdcore-style",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, liminal nostalgia, and surreal childhood spaces.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "dreamcore, weirdcore, traumacore, dream horror, nostalgic horror, surreal childhood, weirdcore edit",
+    "related": "liminal-space-style, surreal-mood, horror-style, compositing, lighting"
+  },
+  {
+    "name": "folk-horror-style",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "folk horror, rural horror, ritual, pagan, pastoral dread, village horror, Wicker Man",
+    "related": "horror-style, environment-artist, set-dressing, vegetation-artist, materials"
+  },
+  {
+    "name": "horror-style",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung.",
+    "best_use": "Use for sparse industrial environments, analog aesthetics, and tension-driven lighting.",
+    "triggers": "horror, psychological horror, scary, Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, Iron Lung, creepy, unsettling",
+    "related": "lighting, environment-artist, lowpoly-style, materials"
+  },
+  {
+    "name": "indie-horror-aesthetics",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "Silent Hill, Fear to Fathom, Puppet Combo, indie horror, corporate horror, cabin horror, hospital horror, forest horror, urban decay horror",
+    "related": "horror-style, psx-horror-style, liminal-space-style, environment-artist, lighting"
+  },
+  {
+    "name": "liminal-space-style",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "liminal, liminal space, Backrooms, empty mall, empty school, poolrooms, transitional space",
+    "related": "horror-style, environment-artist, lighting, materials, scene-assembly"
+  },
+  {
+    "name": "mascot-puppet-horror",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "mascot horror, puppet horror, felt horror, costume horror, Happy Tree wrongness, puppet combo adjacent",
+    "related": "horror-style, stop-motion-craft-style, character-artist, psx-horror-style, materials"
+  },
+  {
+    "name": "psx-horror-style",
+    "group": "Horror Aesthetics",
+    "discipline": "Art direction (horror)",
+    "phase": "Style lock, applied through every pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets.",
+    "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+    "triggers": "PSX horror, PS1 horror, Puppet Combo, retro horror, affine texture, crunchy lowpoly horror, VHS horror",
+    "related": "horror-style, lowpoly-style, lighting, materials, camera-cinematography, compositing"
+  },
+  {
+    "name": "brutalist-mood",
+    "group": "Moods",
+    "discipline": "Art direction (mood)",
+    "phase": "Style lock / lighting pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Level & World Design"
+    ],
+    "summary": "Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition.",
+    "best_use": "Layer an emotional tone on top of a style and world.",
+    "triggers": "brutalist, brutalism, raw concrete, monumental concrete, austere architecture",
+    "related": "archviz, environment-artist, materials, camera-cinematography, minimalist-style"
+  },
+  {
+    "name": "cozy-wholesome-mood",
+    "group": "Moods",
+    "discipline": "Art direction (mood)",
+    "phase": "Style lock / lighting pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Level & World Design"
+    ],
+    "summary": "Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes.",
+    "best_use": "Layer an emotional tone on top of a style and world.",
+    "triggers": "cozy, cute, wholesome, relaxing, peaceful, hygge, warm lighting cozy",
+    "related": "stylized-style, lighting, set-dressing, materials, camera-cinematography"
+  },
+  {
+    "name": "dark-gritty-mood",
+    "group": "Moods",
+    "discipline": "Art direction (mood)",
+    "phase": "Style lock / lighting pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Level & World Design"
+    ],
+    "summary": "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender.",
+    "best_use": "Layer an emotional tone on top of a style and world.",
+    "triggers": "dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, melancholic, tense, eerie, creepy",
+    "related": "horror-style, materials, lighting, set-dressing, environment-artist"
+  },
+  {
+    "name": "dream-surreal-mood",
+    "group": "Moods",
+    "discipline": "Art direction (mood)",
+    "phase": "Style lock / lighting pass",
+    "areas": [
+      "Ideation",
+      "Lighting & Rendering",
+      "Level & World Design"
+    ],
+    "summary": "Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes.",
+    "best_use": "Layer an emotional tone on top of a style and world.",
+    "triggers": "dreamlike, surreal, mysterious, mystical, hopeful, chaotic, uncanny mood",
+    "related": "dream-weirdcore-style, lighting, vfx-fx, compositing, camera-cinematography"
+  },
+  {
+    "name": "apocalypse-worlds",
+    "group": "Worlds & Characters",
+    "discipline": "World-building",
+    "phase": "Ideation / pre-production",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "Level & World Design"
+    ],
+    "summary": "Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets.",
+    "best_use": "Set the setting or character archetype language before modeling starts.",
+    "triggers": "post-apocalyptic, post-apoc, zombie apocalypse, alien invasion, dystopian, utopian, post-human, wasteland",
+    "related": "environment-artist, prop-artist, materials, set-dressing, vehicle-artist"
+  },
+  {
+    "name": "biome-worlds",
+    "group": "Worlds & Characters",
+    "discipline": "World-building",
+    "phase": "Ideation / pre-production",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "Level & World Design"
+    ],
+    "summary": "Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments.",
+    "best_use": "Set the setting or character archetype language before modeling starts.",
+    "triggers": "underwater, desert, arctic, jungle, underground, cave, floating islands, biome, climate setting",
+    "related": "environment-artist, vegetation-artist, lighting, materials, scene-assembly"
+  },
+  {
+    "name": "character-archetypes",
+    "group": "Worlds & Characters",
+    "discipline": "World-building",
+    "phase": "Ideation / pre-production",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "Level & World Design"
+    ],
+    "summary": "Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.).",
+    "best_use": "Set the setting or character archetype language before modeling starts.",
+    "triggers": "archetype, elf, dwarf, orc, goblin, vampire, werewolf, zombie, alien, mecha, android, knight, assassin, superhero, villain, witch, wizard, cowboy, soldier",
+    "related": "character-artist, creature-artist, anime-style, realistic-style, materials"
+  },
+  {
+    "name": "fantasy-worlds",
+    "group": "Worlds & Characters",
+    "discipline": "World-building",
+    "phase": "Ideation / pre-production",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "Level & World Design"
+    ],
+    "summary": "Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language.",
+    "best_use": "Set the setting or character archetype language before modeling starts.",
+    "triggers": "fantasy, medieval, high fantasy, dark fantasy, urban fantasy, castle, magic world",
+    "related": "environment-artist, prop-artist, materials, vegetation-artist, creature-artist"
+  },
+  {
+    "name": "historical-worlds",
+    "group": "Worlds & Characters",
+    "discipline": "World-building",
+    "phase": "Ideation / pre-production",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "Level & World Design"
+    ],
+    "summary": "Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viking, ancient Egypt/Greece/Rome, Victorian, modern, and military eras.",
+    "best_use": "Set the setting or character archetype language before modeling starts.",
+    "triggers": "western, pirate, samurai, ninja, Viking, ancient Egypt, ancient Greece, Roman, Victorian, modern, military, Cold War, World War",
+    "related": "environment-artist, prop-artist, character-artist, materials, set-dressing"
+  },
+  {
+    "name": "sci-fi-punk-worlds",
+    "group": "Worlds & Characters",
+    "discipline": "World-building",
+    "phase": "Ideation / pre-production",
+    "areas": [
+      "Ideation",
+      "Pre-production",
+      "Level & World Design"
+    ],
+    "summary": "Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk.",
+    "best_use": "Set the setting or character archetype language before modeling starts.",
+    "triggers": "sci-fi, hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, clockpunk, retrofuturism",
+    "related": "hard-surface, environment-artist, vehicle-artist, materials, vfx-fx, neon-retrofuturism"
+  },
+  {
+    "name": "genre-action-combat",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "action game, hack and slash, beat em up, brawler, fighting game, combat arena, action adventure",
+    "related": "environment-artist, prop-artist, camera-cinematography, vfx-fx"
+  },
+  {
+    "name": "genre-card-party-idle",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm game presentational spaces in Blender.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "card game, deck builder, party game, idle, incremental, educational, rhythm game, UI stage",
+    "related": "prop-artist, camera-cinematography, materials, lookdev, minimalist-style"
+  },
+  {
+    "name": "genre-metroidvania-roguelike",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "metroidvania, roguelike, roguelite, room modules, procedural rooms, ability gate",
+    "related": "environment-artist, scene-assembly, materials, biome-worlds"
+  },
+  {
+    "name": "genre-narrative-vn",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Film & Cinematics",
+      "Level & World Design"
+    ],
+    "summary": "Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "visual novel, interactive movie, walking simulator, narrative game, story scene, VN background",
+    "related": "camera-cinematography, lighting, set-dressing, archviz, compositing"
+  },
+  {
+    "name": "genre-open-world-sandbox",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "open world, sandbox, open-world, exploration, traversable world, sandbox game",
+    "related": "biome-worlds, environment-artist, vegetation-artist, scene-assembly, lod-pipeline"
+  },
+  {
+    "name": "genre-puzzle-platformer",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "puzzle, platformer, jump puzzle, puzzle game art, platforming",
+    "related": "environment-artist, prop-artist, materials, camera-cinematography"
+  },
+  {
+    "name": "genre-racing-sports",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "racing, sports, track, stadium, race course, sports arena",
+    "related": "vehicle-artist, environment-artist, materials, camera-cinematography"
+  },
+  {
+    "name": "genre-rpg",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "RPG, JRPG, CRPG, ARPG, MMORPG, loot, quest hub, RPG environment",
+    "related": "fantasy-worlds, environment-artist, prop-artist, character-artist, materials"
+  },
+  {
+    "name": "genre-shooter",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "shooter, FPS, TPS, battle royale, extraction shooter, cover shooter, gun game art",
+    "related": "environment-artist, hard-surface, prop-artist, collision-proxy, scene-assembly"
+  },
+  {
+    "name": "genre-soulslike",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "soulslike, souls like, bonfire, fog gate, monumental ruins, difficult action RPG art",
+    "related": "dark-gritty-mood, fantasy-worlds, environment-artist, lighting, set-dressing"
+  },
+  {
+    "name": "genre-stealth",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "stealth, stealth game, shadow play, infiltration, stealth level art",
+    "related": "environment-artist, lighting, materials, scene-assembly"
+  },
+  {
+    "name": "genre-strategy-sim",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, simulation, life sim, farming sim",
+    "related": "isometric-style, environment-artist, prop-artist, scene-assembly, vegetation-artist"
+  },
+  {
+    "name": "genre-survival",
+    "group": "Game Genres",
+    "discipline": "Game & level design",
+    "phase": "Ideation / layout",
+    "areas": [
+      "Ideation",
+      "Level & World Design",
+      "Game Dev"
+    ],
+    "summary": "Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes.",
+    "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+    "triggers": "survival, survival horror, crafting, resource gathering, survival game art",
+    "related": "environment-artist, prop-artist, horror-style, set-dressing, biome-worlds"
+  }
+]

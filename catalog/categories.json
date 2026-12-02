@@ -1,0 +1,145 @@
+{
+  "_about": "Hand-maintained map used by scripts/build-catalog.py. Each group gives a discipline, creative areas, production phase and a best-use line. A skill not listed in any group falls into 'Uncategorized' so new skills still show up. Per-skill overrides (best_use / areas) go in 'overrides'.",
+  "areas_legend": {
+    "Ideation": "concepting, art direction, world and genre lock",
+    "Pre-production": "references, briefs, blockouts, planning",
+    "3D Modeling": "polygon, sculpt and procedural modeling",
+    "2D / Stylized": "2D looks, pixel, cel, illustration-style output",
+    "Texturing & Shading": "UVs, materials, baking, look dev",
+    "Rigging & Animation": "rigs, weights, keyframes, cycles",
+    "Simulation": "cloth, rigid/soft body, destruction",
+    "VFX": "particles, smoke, fire, FX setups",
+    "Lighting & Rendering": "lights, cameras, render settings",
+    "Film & Cinematics": "shot language, cameras, sequences",
+    "Post-production": "compositing, grading, delivery passes",
+    "Game Dev": "game-ready assets, budgets, LODs, collision",
+    "Engine & Code Integration": "export to Unity/Unreal/Godot, pipeline scripting",
+    "Level & World Design": "layout, set dressing, environmental storytelling",
+    "QA & Pipeline": "validation, naming, ship/no-ship gates"
+  },
+  "groups": [
+    {
+      "name": "Direction & Pipeline",
+      "discipline": "Production direction",
+      "phase": "Start / end of every job",
+      "areas": ["Ideation", "Pre-production", "QA & Pipeline"],
+      "best_use": "Plan multi-skill jobs, route work to specialists, gate quality before delivery.",
+      "skills": ["blender-director", "qa-review", "scene-assembly"]
+    },
+    {
+      "name": "Modeling",
+      "discipline": "3D modeling",
+      "phase": "Blockout -> detail",
+      "areas": ["3D Modeling", "Pre-production", "Game Dev"],
+      "best_use": "Build the geometry for the asset type named in the skill.",
+      "skills": ["blender-modeler", "hard-surface", "prop-artist", "vehicle-artist", "character-artist", "creature-artist", "environment-artist", "vegetation-artist", "archviz"]
+    },
+    {
+      "name": "Sculpt, Topology & Procedural",
+      "discipline": "3D modeling (advanced)",
+      "phase": "Detail -> clean topology",
+      "areas": ["3D Modeling", "Game Dev"],
+      "best_use": "High-detail sculpting, animation-ready retopo, or node-driven procedural assets.",
+      "skills": ["sculpting", "retopology", "procedural-modeling", "geometry-nodes"]
+    },
+    {
+      "name": "Surfacing",
+      "discipline": "Texturing & shading",
+      "phase": "After topology is locked",
+      "areas": ["Texturing & Shading", "Game Dev"],
+      "best_use": "Unwrap, texture, bake and shade assets; iterate the look until it reads.",
+      "skills": ["uv-workflow", "texture-workflow", "materials", "lookdev", "hair-groom"]
+    },
+    {
+      "name": "Rigging & Animation",
+      "discipline": "Rigging & animation",
+      "phase": "After final topology",
+      "areas": ["Rigging & Animation", "Film & Cinematics", "Game Dev"],
+      "best_use": "Rig deforming or mechanical assets and animate cycles, combat or shots.",
+      "skills": ["rigging", "animation"]
+    },
+    {
+      "name": "Simulation & VFX",
+      "discipline": "Simulation & effects",
+      "phase": "Shot / gameplay FX pass",
+      "areas": ["Simulation", "VFX", "Film & Cinematics"],
+      "best_use": "Cloth, rigid/soft body, destruction and particle/smoke/fire effects.",
+      "skills": ["cloth-sim", "physics-sim", "vfx-fx"]
+    },
+    {
+      "name": "Lighting, Camera & Render",
+      "discipline": "Lighting & cinematography",
+      "phase": "Look dev -> final frames",
+      "areas": ["Lighting & Rendering", "Film & Cinematics", "Post-production"],
+      "best_use": "Light scenes, frame shots, render stills/animation and composite the result.",
+      "skills": ["lighting", "camera-cinematography", "rendering", "compositing"]
+    },
+    {
+      "name": "Layout & Set Dressing",
+      "discipline": "Level & environment layout",
+      "phase": "Scene assembly",
+      "areas": ["Level & World Design", "Film & Cinematics", "Game Dev"],
+      "best_use": "Dress spaces with props that tell a story and stay readable.",
+      "skills": ["set-dressing"]
+    },
+    {
+      "name": "Optimization & Game Export",
+      "discipline": "Game-ready delivery",
+      "phase": "Before export",
+      "areas": ["Game Dev", "Engine & Code Integration", "QA & Pipeline"],
+      "best_use": "Hit budgets, build LODs and collision, then export cleanly to the target engine.",
+      "skills": ["asset-optimization", "lod-pipeline", "collision-proxy", "export-pipeline", "unity-export", "unreal-export", "godot-export"]
+    },
+    {
+      "name": "Art Styles",
+      "discipline": "Art direction (style)",
+      "phase": "Style lock, applied through every pass",
+      "areas": ["Ideation", "2D / Stylized", "Texturing & Shading", "Lighting & Rendering"],
+      "best_use": "Lock one visual style and apply its rules on top of any modeling/surfacing skill.",
+      "skills": ["anime-style", "cartoon-style", "chibi-style", "comic-book-style", "manga-style", "hand-painted-style", "painterly-style", "stylized-style", "realistic-style", "lowpoly-style", "minimalist-style", "vector-style", "voxel-style", "isometric-style", "pixel-art-style", "hd-2d-style", "retro-8bit-style", "retro-16bit-style", "frutiger-aero-style", "noir-style", "stop-motion-craft-style", "visual-console-eras", "neon-retrofuturism"]
+    },
+    {
+      "name": "Horror Aesthetics",
+      "discipline": "Art direction (horror)",
+      "phase": "Style lock, applied through every pass",
+      "areas": ["Ideation", "Lighting & Rendering", "Film & Cinematics", "Level & World Design"],
+      "best_use": "Pick the horror sub-genre look and its lighting, material and staging rules.",
+      "skills": ["horror-style", "psx-horror-style", "indie-horror-aesthetics", "analog-found-footage-horror", "body-horror-style", "cosmic-eldritch-horror", "folk-horror-style", "mascot-puppet-horror", "liminal-space-style", "dream-weirdcore-style"]
+    },
+    {
+      "name": "Moods",
+      "discipline": "Art direction (mood)",
+      "phase": "Style lock / lighting pass",
+      "areas": ["Ideation", "Lighting & Rendering", "Level & World Design"],
+      "best_use": "Layer an emotional tone on top of a style and world.",
+      "skills": ["brutalist-mood", "cozy-wholesome-mood", "dark-gritty-mood", "dream-surreal-mood"]
+    },
+    {
+      "name": "Worlds & Characters",
+      "discipline": "World-building",
+      "phase": "Ideation / pre-production",
+      "areas": ["Ideation", "Pre-production", "Level & World Design"],
+      "best_use": "Set the setting or character archetype language before modeling starts.",
+      "skills": ["fantasy-worlds", "sci-fi-punk-worlds", "historical-worlds", "apocalypse-worlds", "biome-worlds", "character-archetypes"]
+    },
+    {
+      "name": "Game Genres",
+      "discipline": "Game & level design",
+      "phase": "Ideation / layout",
+      "areas": ["Ideation", "Level & World Design", "Game Dev"],
+      "best_use": "Apply genre readability rules (cover, hazards, landmarks) to spaces and props.",
+      "skills": ["genre-action-combat", "genre-card-party-idle", "genre-metroidvania-roguelike", "genre-narrative-vn", "genre-open-world-sandbox", "genre-puzzle-platformer", "genre-racing-sports", "genre-rpg", "genre-shooter", "genre-soulslike", "genre-stealth", "genre-strategy-sim", "genre-survival"]
+    }
+  ],
+  "overrides": {
+    "blender-director": { "best_use": "Always start here for any multi-step job: writes the production brief and picks the skills." },
+    "qa-review": { "best_use": "Last gate before export or delivery: screenshots, checklist, ship/no-ship." },
+    "scene-assembly": { "best_use": "Organize big scenes: collections, linked libraries, overrides, streaming-friendly sets.", "areas": ["Level & World Design", "Pre-production", "QA & Pipeline"] },
+    "archviz": { "areas": ["3D Modeling", "Lighting & Rendering", "Film & Cinematics"] },
+    "camera-cinematography": { "areas": ["Film & Cinematics", "Pre-production", "Lighting & Rendering"] },
+    "compositing": { "areas": ["Post-production", "VFX", "Film & Cinematics"] },
+    "visual-console-eras": { "areas": ["Ideation", "2D / Stylized", "Post-production"] },
+    "analog-found-footage-horror": { "areas": ["Ideation", "Film & Cinematics", "Post-production"] },
+    "genre-narrative-vn": { "areas": ["Ideation", "Film & Cinematics", "Level & World Design"] }
+  }
+}
