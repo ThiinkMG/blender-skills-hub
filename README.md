@@ -48,14 +48,74 @@ Run it again in the same project to add or remove skills.
 | `scripts/build-catalog.py` | regenerate the catalog |
 | `scripts/deploy.py` | install/remove skills in a project (`--dry-run`, `--remove`, `--force`) |
 
-## Add or remove skills
+## Edits and changes
 
-1. Add a folder with a `SKILL.md` to `skills/` (or delete one).
-2. Put its name in a group in `catalog/categories.json`.
-3. `python scripts/build-catalog.py` → `.\install.ps1`.
+The main reference for changing this repo. Same loop every time:
 
-Updating from upstream: copy the new `.claude/skills/` from arjun988/blender-skills over `skills/`,
-update `skills/UPSTREAM-COMMIT`, rebuild the catalog.
+> **Edit `skills/` and `catalog/categories.json` → run `python scripts/build-catalog.py` → commit and push → run `.\install.ps1` to refresh your local copy.**
+
+Never hand-edit `SKILLS-CATALOG.md`, `catalog/catalog.json` or `hub/blender-skills-hub/references/SKILLS-CATALOG.md` — the build script regenerates all three.
+
+### Which file to edit
+
+| I want to… | Edit | Then |
+|---|---|---|
+| Add a skill | new folder `skills/<name>/SKILL.md` (frontmatter `name`, `description`, and ideally `metadata.domain: blender`, `triggers`, `related-skills`) + add `<name>` to a group in `catalog/categories.json` | rebuild |
+| Remove a skill | delete `skills/<name>/` + remove it from `categories.json` | rebuild |
+| Rename a skill | rename the folder **and** the `name:` in its frontmatter, update `categories.json` and any `related-skills` that mention it | rebuild |
+| Change what a skill does | `skills/<name>/SKILL.md` (its description feeds the catalog's "What it does" and "Best use") | rebuild |
+| Change a skill's group, areas or best-use text | `catalog/categories.json` (`groups` for the group, `overrides` for one skill) | rebuild |
+| Add a creative area or group | `areas_legend` / `groups` in `categories.json` | rebuild |
+| Change how the planner talks, asks or plans | `hub/blender-skills-hub/SKILL.md` | install |
+| Add or change a workflow recipe | `hub/blender-skills-hub/references/workflow-recipes.md` | install |
+| Change what gets written into projects | `scripts/deploy.py` (shared helpers in `scripts/hublib.py`) | install |
+| Change shared docs the skills link to | `skills/references/` | rebuild |
+
+### Step by step
+
+```powershell
+cd blender-skills-hub
+git pull                                 # start from the latest
+# ...make your edits...
+python scripts/build-catalog.py          # regenerates the catalog; warns about problems
+git add -A
+git commit -m "Add <skill> / change <thing>"
+git push
+.\install.ps1                            # refresh ~/.claude/skills/blender-skills-hub
+```
+
+`build-catalog.py` prints:
+- `Uncategorized (...)` — a skill folder exists but isn't in any group in `categories.json`. It still appears in the catalog, under *Uncategorized*.
+- `Listed in categories.json but not in the library (...)` — a name in `categories.json` has no folder (typo, or a removed skill).
+
+Fix both before committing.
+
+### After a change: projects
+
+Projects keep their own copies, so a change here does not reach them on its own. In the project,
+run `/blender-skills-hub` again and ask to update, or directly:
+
+```powershell
+python "$HOME\.claude\skills\blender-skills-hub\scripts\deploy.py" --project . --skills <name> --force
+```
+
+`--force` replaces the project's copy with the new one; `--dry-run` shows what would change;
+`--remove <name>` takes a skill out. The project's `blender-skills/SKILLS-CATALOG.md` is rewritten
+each time.
+
+### Updating from upstream
+
+The skills come from [arjun988/blender-skills](https://github.com/arjun988/blender-skills). To pull their changes:
+
+1. Clone or pull that repo.
+2. Copy its `.claude/skills/` over `skills/` (your own added skills stay; check deleted or renamed ones).
+3. Write its commit hash into `skills/UPSTREAM-COMMIT`.
+4. Rebuild, fix any warnings, commit, push, install.
+
+### Contributing
+
+Fork, make the change following the loop above, run `build-catalog.py` with no warnings, and open
+a pull request that says which skills or files changed and why.
 
 ## License
 
